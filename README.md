@@ -170,3 +170,7 @@ Possible future improvements for this repository:
 ## License
 
 No license has been selected yet. Add a license before sharing or reusing this repository in a broader public or collaborative context.
+
+## VS Code
+
+This repository is also managed with Visual Studio Code.
